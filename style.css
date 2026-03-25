@@ -1,0 +1,285 @@
+body {
+    font-family: Arial;
+    background: #fff0f5;
+    margin: 0;
+}
+
+header {
+    background: #ff69b4;
+    padding: 15px;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.product {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 10px;
+    display: inline-block;
+    width: 200px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+button {
+    background: #ff69b4;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+/* Form Container */
+.form-container {
+    width: 350px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Title */
+.form-container h2 {
+    margin-bottom: 20px;
+    color: #ff69b4;
+}
+
+/* Labels */
+.form-container label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Inputs */
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Button */
+.form-container button {
+    margin-top: 20px;
+    width: 100%;
+    background: #ff69b4;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+/* Success Message */
+.success {
+    text-align: center;
+    color: green;
+    margin-top: 15px;
+}
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ff69b4;
+    padding: 15px 30px;
+    color: white;
+}
+
+.logo {
+    margin: 0;
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+/* Cart Title */
+.cart-title {
+    text-align: center;
+    margin: 20px;
+    color: #ff69b4;
+}
+
+/* Cart Item */
+.cart-item {
+    display: flex;
+    align-items: center;
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 12px;
+    width: 60%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Image */
+.cart-item img {
+    border-radius: 10px;
+    margin-right: 15px;
+}
+
+/* Details */
+.cart-details h3 {
+    margin: 0;
+}
+
+.cart-details p {
+    color: #555;
+}
+
+/* Total Section */
+.cart-total {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.cart-total button {
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+/* Empty Cart */
+.empty-cart {
+    text-align: center;
+    font-size: 18px;
+    color: gray;
+}
+/* Login Form Container */
+.form-container {
+    width: 350px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Title */
+.form-container h2 {
+    margin-bottom: 20px;
+    color: #ff69b4;
+}
+
+/* Labels */
+.form-container label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Inputs */
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Button */
+.form-container button {
+    margin-top: 20px;
+    width: 100%;
+    background: #ff69b4;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Success Message */
+.success {
+    text-align: center;
+    color: green;
+    margin-top: 15px;
+}
+
+/* Error Message */
+.error {
+    text-align: center;
+    color: red;
+    margin-top: 15px;
+}
+/* Checkout Form */
+.form-container {
+    width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Title */
+.form-container h2 {
+    margin-bottom: 20px;
+    color: #ff69b4;
+}
+
+/* Labels */
+.form-container label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Inputs & Textarea */
+.form-container input,
+.form-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Button */
+.form-container button {
+    margin-top: 20px;
+    width: 100%;
+    background: #ff69b4;
+    color: white;
+    border-radius: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Success Message */
+.success {
+    color: green;
+    margin-top: 15px;
+}
+
+/* Empty Cart */
+.empty-cart {
+    color: gray;
+    font-size: 16px;
+}
+
+/* Total Amount */
+.total-amount {
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #ff69b4;
+}
